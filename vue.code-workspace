@@ -1,0 +1,19 @@
+{
+	"folders": [
+		{
+			"name": "JAVASCRIPT",
+			"path": "../JAVASCRIPT"
+		},
+		{
+			"name": "17",
+			"path": "../17"
+		},
+		{
+			"name": "REP",
+			"path": ".."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "REP"
+	}
+}
