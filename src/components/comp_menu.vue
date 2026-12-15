@@ -5,13 +5,13 @@ import { ref, onMounted, onUnmounted } from "vue";
 const links = ref([
   { texto: "¿Qué es Vue?", url: "/", interna: true },
   { texto: "Estructura de carpetas", url: "/pagina-2", interna: true },
+  { texto: "Componentes", url: "/componentes_3", interna: true },
   { texto: "Servicios", url: "#", desplegable: true, sublinks: [
       { texto: "Diseño web", url: "#" },
       { texto: "Desarrollo", url: "#" },
       { texto: "Marketing", url: "#" },
       { texto: "Consultoría", url: "#" },
   ]},
-  { texto: "Blog", url: "#" },
   { texto: "Contacto", url: "#" },
 ]);
 
